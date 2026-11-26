@@ -1,4 +1,4 @@
-# Método INEMA: NotebookLM como Research, Script e Prompt Engineer (Passo a passo completo)
+# Método ARCKHÉ: NotebookLM como Research, Script e Prompt Engineer (Passo a passo completo)
 
 > Objetivo: transformar o **Google NotebookLM** em uma “máquina” de criaçêo com IA:  
 > **(1) Pesquisa confiável**, **(2) Roteiros no seu estilo**, **(3) Prompts profissionais com sintaxe correta**.
@@ -27,7 +27,7 @@ Você vai criar **3 notebooks** (um para cada funçêo):
 ### 1.1 Criar o notebook
 - Abra o NotebookLM
 - Clique em **Create new**
-- Nome sugerido: **INEMA — Research Engine**
+- Nome sugerido: **ARCKHÉ — Research Engine**
 
 ### 1.2 Adicionar fontes (o “cérebro”)
 Aqui você vai adicionar **URLs e/ou PDFs** de fontes confiáveis, por exemplo:
@@ -83,7 +83,7 @@ Uma boa resposta do Research Engine entrega:
 
 ### 2.1 Criar o notebook
 - **Create new**
-- Nome sugerido: **INEMA — Script Engine**
+- Nome sugerido: **ARCKHÉ — Script Engine**
 
 ### 2.2 Alimentar com seu estilo (fontes)
 Você precisa subir “amostras” suas. Opções:
@@ -120,7 +120,7 @@ Copie e preencha:
 - Público:  
 - Tom: (mais agressivo / mais calmo / humor leve)  
 - Conteúdo obrigatório (3 bullets):  
-- CTA: (ex: “está no inema.club”)  
+- CTA: (ex: “está no ARCKHÉ AI”)  
 - Entregar: roteiro falado + versêo curta (legenda).
 
 ### 2.5 Checklist de qualidade (roteiro viral)
@@ -141,7 +141,7 @@ Antes de publicar, confirme:
 
 ### 3.1 Criar o notebook
 - **Create new**
-- Nome sugerido: **INEMA — Prompt Engineering Engine**
+- Nome sugerido: **ARCKHÉ — Prompt Engineering Engine**
 
 ### 3.2 Coletar documentaçêo oficial (PDF)
 Para cada modelo (imagem/vídeo), busque:
@@ -166,7 +166,7 @@ Para cada modelo (imagem/vídeo), busque:
 > **Formato de resposta obrigatório:**  
 > 1) Prompt final (copiar e colar)  
 > 2) Variaçêo 1 (mais realista)  
-> 3) Variaçêo 2 (mais cinematográfica)  
+> 3) Variaçêo 2 (mais cARCKHÉtográfica)  
 > 4) Lista de parâmetros usados + por quê  
 > 5) Checklist rápido de uso (onde colar, formato, proporçêo)
 
@@ -177,7 +177,7 @@ Copie e preencha:
 - Modelo/ferramenta:  
 - Objetivo: (thumbnail, capa, anúncio)  
 - Assunto principal:  
-- Estilo: (realista / cinematic / anime / etc.)  
+- Estilo: (realista / cARCKHÉtic / anime / etc.)  
 - Ambiente:  
 - Iluminaçêo:  
 - Câmera: (ângulo, lente, enquadramento)  
@@ -219,7 +219,7 @@ Copie e preencha:
 - Legendas grandes e curtas
 - Cortes a cada 1–2s (se fizer sentido)
 - Pergunta no final para comentários
-- CTA em 1 frase: “Tá no inema.club”
+- CTA em 1 frase: “Tá no ARCKHÉ AI”
 
 ---
 
@@ -229,7 +229,7 @@ Copie e preencha:
 > Crie um roteiro falado de 60 segundos explicando o método de 3 motores no NotebookLM.  
 > Use linguagem brasileira, direta, ritmo rápido.  
 > Estrutura: Hook (0–2s), Promessa (2–6s), 3 passos (6–45s), Insight (45–55s), CTA (55–60s).  
-> CTA: “tudo está no inema.club — você quer?”
+> CTA: “tudo está no ARCKHÉ AI — você quer?”
 
 ### 5.2 Prompt para o Research Engine
 > Quero montar um canal sobre IA para iniciantes no Brasil.  
@@ -240,7 +240,7 @@ Copie e preencha:
 > Responda somente com base nas fontes deste notebook.
 
 ### 5.3 Prompt para o Prompt Engineer (Thumbnail)
-> Usando somente a documentaçêo carregada, gere um prompt para uma thumbnail cinematográfica:  
+> Usando somente a documentaçêo carregada, gere um prompt para uma thumbnail cARCKHÉtográfica:  
 > “cérebro de IA futurista brilhando, estilo high-end, contraste forte, foco no centro, fundo minimalista, sem texto, formato 16:9”.  
 > Entregue prompt final + 2 variações + parâmetros usados.
 
@@ -276,7 +276,7 @@ Copie e preencha:
 ---
 
 ## 8) CTA (para usar nos seus roteiros)
-> “Se você quer montar essa máquina completa passo a passo, tá tudo no **inema.club**. Você quer?”
+> “Se você quer montar essa máquina completa passo a passo, tá tudo no **ARCKHÉ AI**. Você quer?”
 
 ---
 

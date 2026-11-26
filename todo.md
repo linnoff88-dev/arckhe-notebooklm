@@ -32,7 +32,7 @@ Trilha 3 (Purple)  — NotebookLM para Criadores   [Módulos 3.1 a 3.6]
 | Módulo 2.4 — Boas Práticas | `curso/trilha2/modulo-2-4.html` | ✅ Criado |
 | Módulo Bônus — Projetos | `curso/trilha2/modulo-2-bonus.html` | ✅ Criado |
 | Trilha 3 — Index | `curso/trilha3/index.html` | ✅ Criado |
-| Módulo 3.1 — Método INEMA | `curso/trilha3/modulo-3-1.html` | ✅ Criado |
+| Módulo 3.1 — Método ARCKHÉ | `curso/trilha3/modulo-3-1.html` | ✅ Criado |
 | Módulo 3.2 — Research Engine | `curso/trilha3/modulo-3-2.html` | ✅ Criado |
 | Módulo 3.3 — Script Engine | `curso/trilha3/modulo-3-3.html` | ✅ Criado |
 | Módulo 3.4 — Prompt Engineering | `curso/trilha3/modulo-3-4.html` | ✅ Criado |
@@ -44,7 +44,7 @@ Trilha 3 (Purple)  — NotebookLM para Criadores   [Módulos 3.1 a 3.6]
 ## TRILHA 1 — Fundamentos e Ferramentas (Emerald)
 
 ### ✅ index.html — Landing Page
-- [x] Nav: Logo + INEMA.CLUB + Trilhas + Theme Toggle
+- [x] Nav: Logo + ARCKHÉ AI + Trilhas + Theme Toggle
 - [x] Hero: título, descriçêo, stats (2 trilhas, 8+ módulos, 50+ tópicos, ~10h)
 - [x] Cards das 2 trilhas com módulos listados
 - [x] Seçêo "Por que aprender NotebookLM?"
@@ -174,7 +174,7 @@ Trilha 3 (Purple)  — NotebookLM para Criadores   [Módulos 3.1 a 3.6]
 - [x] Números em círculo (nêo setas)
 - [x] Navegaçêo: Voltar Trilha 2 / Começar Trilha 3
 
-### ✅ curso/trilha3/modulo-3-1.html — Método INEMA — Os 3 Engines
+### ✅ curso/trilha3/modulo-3-1.html — Método ARCKHÉ — Os 3 Engines
 - [x] 6 tópicos: o método, regra de ouro, os 3 notebooks, quando usar, limitações, primeiros passos
 - [x] 3 seções por tópico (O que é / Por que aprender / Conceitos-chave)
 - [x] Resumo final com checklist de aprendizado
@@ -208,7 +208,7 @@ Antes de marcar qualquer página como ✅, verificar:
 - [ ] Botões à ESQUERDA (`justify-start`)
 - [ ] Números em círculo (nêo setas)
 - [ ] 3 seções por tópico
-- [ ] INEMA.CLUB presente (`text-sky-400`)
+- [ ] ARCKHÉ AI presente (`text-sky-400`)
 - [ ] Light mode CSS incluído
 - [ ] Título módulo `text-2xl`
 - [ ] Dark/light mode funcionando
