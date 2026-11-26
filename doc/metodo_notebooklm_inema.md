@@ -1,13 +1,13 @@
 # Método INEMA: NotebookLM como Research, Script e Prompt Engineer (Passo a passo completo)
 
-> Objetivo: transformar o **Google NotebookLM** em uma “máquina” de criação com IA:  
+> Objetivo: transformar o **Google NotebookLM** em uma “máquina” de criaçêo com IA:  
 > **(1) Pesquisa confiável**, **(2) Roteiros no seu estilo**, **(3) Prompts profissionais com sintaxe correta**.
 
 ---
 
 ## 0) O que você vai construir
 
-Você vai criar **3 notebooks** (um para cada função):
+Você vai criar **3 notebooks** (um para cada funçêo):
 
 1. **Research Engine (Pesquisador)**  
    Um notebook que recomenda ferramentas e estratégias **somente com base nas fontes que você forneceu** (zero achismo).
@@ -16,9 +16,9 @@ Você vai criar **3 notebooks** (um para cada função):
    Um notebook treinado com seus próprios vídeos/textos para gerar roteiros **com sua identidade** (natural para fala).
 
 3. **Prompt Engineering Engine (Engenheiro de prompt)**  
-   Um notebook alimentado com **documentação oficial** dos modelos (imagem/vídeo) para gerar prompts **com sintaxe e parâmetros corretos**.
+   Um notebook alimentado com **documentaçêo oficial** dos modelos (imagem/vídeo) para gerar prompts **com sintaxe e parâmetros corretos**.
 
-> Regra de ouro do NotebookLM: ele é **forte quando você dá boas fontes**. Ele não “adivinha” nem “se atualiza sozinho”.
+> Regra de ouro do NotebookLM: ele é **forte quando você dá boas fontes**. Ele nêo “adivinha” nem “se atualiza sozinho”.
 
 ---
 
@@ -48,10 +48,10 @@ Cole algo assim em **Custom instructions**:
 > **INSTRUÇÕES — Research Engine**  
 > Você é um consultor de ferramentas de IA para criadores de conteúdo no Brasil.  
 > Use **somente** as fontes carregadas neste notebook.  
-> Sua missão é recomendar uma stack prática para o meu cenário, respeitando: orçamento, nível, hardware, idioma e objetivo.  
+> Sua missêo é recomendar uma stack prática para o meu cenário, respeitando: orçamento, nível, hardware, idioma e objetivo.  
 > Evite soluções caras/enterprise.  
 > **Formato de resposta obrigatório:**  
-> 1) Recomendações por etapa (Pesquisa / Roteiro / Voz / Thumb / Edição / Publicação)  
+> 1) Recomendações por etapa (Pesquisa / Roteiro / Voz / Thumb / Ediçêo / Publicaçêo)  
 > 2) Por que serve para minhas restrições  
 > 3) Prós e contras  
 > 4) Alternativa gratuita quando existir  
@@ -75,7 +75,7 @@ Copie e preencha:
 Uma boa resposta do Research Engine entrega:
 - Uma stack enxuta (poucas ferramentas)
 - Um motivo claro para cada escolha
-- Um plano de execução (checklist)
+- Um plano de execuçêo (checklist)
 
 ---
 
@@ -88,7 +88,7 @@ Uma boa resposta do Research Engine entrega:
 ### 2.2 Alimentar com seu estilo (fontes)
 Você precisa subir “amostras” suas. Opções:
 - Links de **5 a 15 vídeos** seus (os melhores e mais representativos)
-- **Transcrições** (você pode colar texto de transcrição)
+- **Transcrições** (você pode colar texto de transcriçêo)
 - Roteiros antigos (Google Docs/PDF/Markdown)
 - Posts seus (threads, captions, e-mails)
 
@@ -102,9 +102,9 @@ Você precisa subir “amostras” suas. Opções:
 > Analise e imite meu tom: brasileiro, direto, com energia, didático e sem enrolar.  
 > Escreva para ser falado (frases curtas, ritmo rápido, pausas).  
 > Evite frases robóticas e clichês de IA.  
-> Use: quebra de padrão, perguntas, curiosidade, micro-promessas, exemplos práticos.  
-> **Estrutura padrão (Reels/TikTok 60s):**  
-> - 0–2s: Hook (quebra de padrão)  
+> Use: quebra de padrêo, perguntas, curiosidade, micro-promessas, exemplos práticos.  
+> **Estrutura padrêo (Reels/TikTok 60s):**  
+> - 0–2s: Hook (quebra de padrêo)  
 > - 2–6s: Promessa (o que vou ganhar)  
 > - 6–40s: Passos (1–3 passos no máximo, bem visuais)  
 > - 40–52s: Prova/Insight (por que funciona)  
@@ -121,12 +121,12 @@ Copie e preencha:
 - Tom: (mais agressivo / mais calmo / humor leve)  
 - Conteúdo obrigatório (3 bullets):  
 - CTA: (ex: “está no inema.club”)  
-- Entregar: roteiro falado + versão curta (legenda).
+- Entregar: roteiro falado + versêo curta (legenda).
 
 ### 2.5 Checklist de qualidade (roteiro viral)
 Antes de publicar, confirme:
 - Hook nos **2 primeiros segundos**
-- 1 ideia principal (não 5)
+- 1 ideia principal (nêo 5)
 - Frases curtas (fácil de falar no Heygen)
 - Uma pergunta no meio
 - Um “pattern interrupt” (ex: “para tudo”, “olha isso”)
@@ -143,10 +143,10 @@ Antes de publicar, confirme:
 - **Create new**
 - Nome sugerido: **INEMA — Prompt Engineering Engine**
 
-### 3.2 Coletar documentação oficial (PDF)
+### 3.2 Coletar documentaçêo oficial (PDF)
 Para cada modelo (imagem/vídeo), busque:
-- Documentação oficial (parâmetros, exemplos)
-- Guia de boas práticas (quando oficial não existir)
+- Documentaçêo oficial (parâmetros, exemplos)
+- Guia de boas práticas (quando oficial nêo existir)
 - Restrições e formatos (aspect ratio, seed, negative prompt, etc.)
 
 **Como salvar em PDF (recomendado)**
@@ -162,13 +162,13 @@ Para cada modelo (imagem/vídeo), busque:
 > Aja como um engenheiro sênior de prompt.  
 > Seu conhecimento é **estritamente limitado** às documentações carregadas neste notebook.  
 > Use **apenas** parâmetros, sintaxe e recursos que existirem nas fontes.  
-> Se eu pedir algo que não existe na doc, diga: “não encontrado na documentação” e proponha uma alternativa **dentro do que existe**.  
+> Se eu pedir algo que nêo existe na doc, diga: “nêo encontrado na documentaçêo” e proponha uma alternativa **dentro do que existe**.  
 > **Formato de resposta obrigatório:**  
 > 1) Prompt final (copiar e colar)  
-> 2) Variação 1 (mais realista)  
-> 3) Variação 2 (mais cinematográfica)  
+> 2) Variaçêo 1 (mais realista)  
+> 3) Variaçêo 2 (mais cinematográfica)  
 > 4) Lista de parâmetros usados + por quê  
-> 5) Checklist rápido de uso (onde colar, formato, proporção)
+> 5) Checklist rápido de uso (onde colar, formato, proporçêo)
 
 ### 3.4 Prompt template (imagem)
 Copie e preencha:
@@ -179,20 +179,20 @@ Copie e preencha:
 - Assunto principal:  
 - Estilo: (realista / cinematic / anime / etc.)  
 - Ambiente:  
-- Iluminação:  
+- Iluminaçêo:  
 - Câmera: (ângulo, lente, enquadramento)  
-- Emoção:  
-- Texto na imagem? (sim/não)  
+- Emoçêo:  
+- Texto na imagem? (sim/nêo)  
 - Restrições: (sem logos, sem marcas, sem gore, etc.)  
 - Formato: (9:16 / 16:9 / 1:1)  
-- Entregar **somente usando sintaxe da documentação carregada**.
+- Entregar **somente usando sintaxe da documentaçêo carregada**.
 
 ### 3.5 Prompt template (vídeo)
 Copie e preencha:
 
 **PROMPT — Prompt Engineer (Vídeo)**
 - Modelo/ferramenta:  
-- Duração desejada:  
+- Duraçêo desejada:  
 - Estilo:  
 - Cena (o que acontece em 1 frase):  
 - Movimento de câmera:  
@@ -211,10 +211,10 @@ Copie e preencha:
 1) **Research Engine** → escolhe stack e caminho  
 2) **Script Engine** → gera roteiro 60s (fala natural)  
 3) **Prompt Engineer** → cria prompt de thumb e/ou b-roll  
-4) Produção (Heygen + editor)  
-5) Publicação (título/legenda/CTA)
+4) Produçêo (Heygen + editor)  
+5) Publicaçêo (título/legenda/CTA)
 
-### 4.2 Checklist de publicação (Reels/TikTok)
+### 4.2 Checklist de publicaçêo (Reels/TikTok)
 - Gancho forte nos 2s iniciais
 - Legendas grandes e curtas
 - Cortes a cada 1–2s (se fizer sentido)
@@ -235,12 +235,12 @@ Copie e preencha:
 > Quero montar um canal sobre IA para iniciantes no Brasil.  
 > Orçamento: R$0–R$50/mês.  
 > Hardware: Windows 8GB RAM.  
-> Preciso: roteiro, voz, thumb, edição simples.  
+> Preciso: roteiro, voz, thumb, ediçêo simples.  
 > Recomende uma stack completa e explique por que serve para minhas restrições.  
 > Responda somente com base nas fontes deste notebook.
 
 ### 5.3 Prompt para o Prompt Engineer (Thumbnail)
-> Usando somente a documentação carregada, gere um prompt para uma thumbnail cinematográfica:  
+> Usando somente a documentaçêo carregada, gere um prompt para uma thumbnail cinematográfica:  
 > “cérebro de IA futurista brilhando, estilo high-end, contraste forte, foco no centro, fundo minimalista, sem texto, formato 16:9”.  
 > Entregue prompt final + 2 variações + parâmetros usados.
 
@@ -249,23 +249,23 @@ Copie e preencha:
 ## 6) Erros comuns e como corrigir
 
 ### 6.1 “O NotebookLM inventou coisa”
-- Sua instrução está fraca. Reforce: **“use somente fontes carregadas”**.
-- Suas fontes são vagas. Troque por docs oficiais/PDFs.
-- Peça explicitamente: **“cite de qual fonte veio cada afirmação”** (quando aplicável).
+- Sua instruçêo está fraca. Reforce: **“use somente fontes carregadas”**.
+- Suas fontes sêo vagas. Troque por docs oficiais/PDFs.
+- Peça explicitamente: **“cite de qual fonte veio cada afirmaçêo”** (quando aplicável).
 
 ### 6.2 “O roteiro ficou robótico”
 - Adicione mais exemplos do seu estilo (mais vídeos/transcrições).
 - Coloque nas instruções: “evite clichês e frases de IA”.
 - Peça: “escreva para ser falado, com pausas e frases curtas”.
 
-### 6.3 “O prompt não funciona no modelo”
-- Você provavelmente usou parâmetros que **não existem** no modelo.
-- Garanta que a documentação do modelo certo está no notebook.
+### 6.3 “O prompt nêo funciona no modelo”
+- Você provavelmente usou parâmetros que **nêo existem** no modelo.
+- Garanta que a documentaçêo do modelo certo está no notebook.
 - Exija: “use somente sintaxe da doc”.
 
 ---
 
-## 7) Próximo passo (execução diária em 10 minutos)
+## 7) Próximo passo (execuçêo diária em 10 minutos)
 
 **Rotina diária (10 min)**
 1) Research Engine: “o que mudou no meu nicho?” (1–2 min)  
@@ -282,4 +282,4 @@ Copie e preencha:
 
 ### Nota
 Este documento descreve um **método**. As ferramentas específicas podem variar.  
-O que não muda: **fontes confiáveis → estilo treinado → prompts com sintaxe oficial**.
+O que nêo muda: **fontes confiáveis → estilo treinado → prompts com sintaxe oficial**.

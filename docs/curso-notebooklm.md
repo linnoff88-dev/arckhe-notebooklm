@@ -1,7 +1,7 @@
 # CURSO COMPLETO: GOOGLE NOTEBOOKLM — DO ZERO AO AVANCADO
 
 > Documento gerado em: Fevereiro 2026
-> Baseado em pesquisa profunda de documentação oficial + comunidade
+> Baseado em pesquisa profunda de documentaçêo oficial + comunidade
 
 ---
 
@@ -19,10 +19,10 @@
 
 ## O QUE É O NOTEBOOKLM — VISAO GERAL
 
-O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo Google Labs que utiliza inteligência artificial (especificamente o modelo Google Gemini) para ajudar usuários a interagir com seus próprios documentos.
+O NotebookLM é uma ferramenta de pesquisa e anotaçêo online desenvolvida pelo Google Labs que utiliza inteligência artificial (especificamente o modelo Google Gemini) para ajudar usuários a interagir com seus próprios documentos.
 
 - É fundamentalmente **"source-grounded"** (ancorado em fontes): responde **APENAS** com base nos documentos que você carrega.
-- Usa tecnologia **RAG** (Retrieval Augmented Generation), o que resulta em apenas **13% de taxa de alucinação** vs 40% do ChatGPT.
+- Usa tecnologia **RAG** (Retrieval Augmented Generation), o que resulta em apenas **13% de taxa de alucinaçêo** vs 40% do ChatGPT.
 - Público-alvo: estudantes, pesquisadores, profissionais de conhecimento, jornalistas, advogados, equipes corporativas.
 
 ---
@@ -33,8 +33,8 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 |---|---|
 | Maio 2023 | Anúncio como "Project Tailwind" no Google I/O |
 | Julho 2023 | Lançamento experimental como NotebookLM |
-| Outubro 2023 | Remoção do rótulo "experimental" |
-| Dezembro 2023 | Integração com Gemini Pro, fim da lista de espera |
+| Outubro 2023 | Remoçêo do rótulo "experimental" |
+| Dezembro 2023 | Integraçêo com Gemini Pro, fim da lista de espera |
 | Junho 2024 | Lançamento no Brasil e países lusófonos |
 | Setembro 2024 | Audio Overviews (viral globalmente) |
 | Dezembro 2024 | NotebookLM Plus; Enterprise; Google Agentspace |
@@ -55,7 +55,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 | Consultas de chat por dia | 50 | 500 | Máximo |
 | Gerações de audio por dia | 3 | 20 | Máximo |
 | Compartilhamento de equipe | Limitado | Sim, com analytics | Sim, avançado |
-| Personalização de respostas | Não | Sim | Sim |
+| Personalizaçêo de respostas | Nêo | Sim | Sim |
 
 - **Google One AI Premium**: USD 19,99/mês
 - **Google Workspace Business Standard**: USD 14/usuário/mês
@@ -70,7 +70,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 > *"O que é, por que importa e como funciona por baixo dos panos"*
 
 **Aulas:**
-1. O que é o NotebookLM? História e evolução (Project Tailwind → hoje)
+1. O que é o NotebookLM? História e evoluçêo (Project Tailwind → hoje)
 2. Como funciona a tecnologia por dentro (RAG — Retrieval Augmented Generation)
 3. NotebookLM vs ChatGPT vs Perplexity vs Notion AI — Quando usar cada um?
 4. Planos: Gratuito vs Plus vs Ultra — Vale a pena pagar?
@@ -86,12 +86,12 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 2. Como carregar fontes corretamente + limites importantes
 3. "Cirurgia nos documentos" — preparando fontes para melhores resultados
 4. Selecionando fontes específicas na conversa (checkboxes)
-5. Integração com Google Drive: sincronização automática
+5. Integraçêo com Google Drive: sincronizaçêo automática
 6. Prática guiada: montando seu primeiro notebook de pesquisa
 
 **Tipos de arquivo suportados:**
 - PDFs (upload direto ou URL)
-- Google Docs, Slides, Sheets (com sincronização)
+- Google Docs, Slides, Sheets (com sincronizaçêo)
 - Microsoft Word (.docx)
 - Arquivos de texto (.txt, Markdown)
 - URLs de páginas web
@@ -110,10 +110,10 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 **Aulas:**
 1. Interface de chat: entendendo as citações clicáveis
 2. Tipos de pergunta que funcionam melhor
-3. Prompts básicos: resumo, explicação, comparação
-4. Prompts intermediários: análise crítica, identificação de contradições
+3. Prompts básicos: resumo, explicaçêo, comparaçêo
+4. Prompts intermediários: análise crítica, identificaçêo de contradições
 5. Prompts avançados (Super Prompts da comunidade)
-6. Limitações do chat: o que o NotebookLM não consegue fazer
+6. Limitações do chat: o que o NotebookLM nêo consegue fazer
 
 **Prompts recomendados pela comunidade:**
 
@@ -121,7 +121,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 - "Percorra todos os materiais e identifique as 5 questões mais importantes que alguém precisa responder para verdadeiramente compreender este tópico."
 
 **Análise de contradições:**
-- "Identifique as principais contradições ou descobertas conflitantes. Para cada uma: a afirmação específica de cada lado (citada com referências), possíveis razões para o desacordo, e que tipo de evidência ajudaria a resolver o conflito."
+- "Identifique as principais contradições ou descobertas conflitantes. Para cada uma: a afirmaçêo específica de cada lado (citada com referências), possíveis razões para o desacordo, e que tipo de evidência ajudaria a resolver o conflito."
 
 **Ensino e aprendizagem:**
 - "Explique este conceito como se estivesse ensinando para um estudante do ensino médio."
@@ -153,16 +153,16 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 - Disponível em mais de 80 idiomas
 - Pode "entrar" na conversa e interagir por voz
 - Download para escuta offline
-- Versão "Brief": 2-3 minutos com um único host
-- Personalização via prompt antes de gerar
+- Versêo "Brief": 2-3 minutos com um único host
+- Personalizaçêo via prompt antes de gerar
 
 **Mind Map:**
 - Clique em nós para fazer perguntas sobre aquele tópico
 - Exportável para ferramentas externas (XMind)
 
 **Slide Deck — dois tipos:**
-1. Slides detalhados: para distribuição/leitura
-2. Slides de apresentação: bullet points para uso ao vivo
+1. Slides detalhados: para distribuiçêo/leitura
+2. Slides de apresentaçêo: bullet points para uso ao vivo
 
 **Deep Research — dois modos:**
 - Fast Research: varredura rápida
@@ -175,10 +175,10 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 
 **Aulas:**
 1. NotebookLM para Estudantes: flashcards, quizzes, guias de estudo
-2. NotebookLM para Pesquisa Acadêmica: revisão de literatura com 30+ artigos
+2. NotebookLM para Pesquisa Acadêmica: revisêo de literatura com 30+ artigos
 3. NotebookLM para Profissionais: onboarding, reuniões, relatórios
 4. NotebookLM para Criadores de Conteúdo: podcasts, scripts, newsletters
-5. NotebookLM para Jornalistas: investigação e análise de documentos
+5. NotebookLM para Jornalistas: investigaçêo e análise de documentos
 6. NotebookLM para Advogados e Compliance
 7. NotebookLM para Educadores: criando materiais didáticos
 
@@ -187,10 +187,10 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 | Perfil | Usos principais |
 |---|---|
 | Estudante | Flashcards, quizzes, Audio Overview para estudo em trânsito |
-| Pesquisador | Revisão de literatura de 30-50 artigos, identificar contradições |
-| Profissional | Onboarding, briefings de reunião, relatórios executivos |
+| Pesquisador | Revisêo de literatura de 30-50 artigos, identificar contradições |
+| Profissional | Onboarding, briefings de reuniêo, relatórios executivos |
 | Criador de conteúdo | Podcasts, séries de episódios, scripts de vídeo |
-| Jornalista | Análise de documentos FOIA, investigação, contextualizaçao |
+| Jornalista | Análise de documentos FOIA, investigaçêo, contextualizaçao |
 | Advogado | Jurisprudência, contratos, compliance regulatório |
 | Educador | Questões de prova, guias de estudo, análise literária |
 | Profissional de saúde | Literatura médica, protocolos, onboarding de equipe |
@@ -203,7 +203,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 **Aulas:**
 1. Compartilhando notebooks: permissões (Viewer vs Editor)
 2. Notebooks públicos: criando bases de conhecimento abertas
-3. Colaboração em tempo real
+3. Colaboraçêo em tempo real
 4. Analytics de uso (Plus)
 5. NotebookLM Enterprise: uso corporativo
 
@@ -213,7 +213,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 
 **Limites de compartilhamento:**
 - Gmail pessoal: até 50 usuários por notebook
-- Corporativo/educacional: usuários ilimitados (mesma organização)
+- Corporativo/educacional: usuários ilimitados (mesma organizaçêo)
 
 ---
 
@@ -222,11 +222,11 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 
 **Aulas:**
 1. Os 20+ hacks mais usados pela comunidade
-2. Extensão Chrome: YouTube to NotebookLM
-3. Integração NotebookLM + Obsidian + Google Drive
+2. Extensêo Chrome: YouTube to NotebookLM
+3. Integraçêo NotebookLM + Obsidian + Google Drive
 4. Criando séries de podcasts multi-episódios
 5. Análise de concorrentes com NotebookLM
-6. Fluxo completo: pesquisa → análise → publicação
+6. Fluxo completo: pesquisa → análise → publicaçêo
 7. App mobile: recursos exclusivos e uso em movimento
 
 **Hacks destacados da comunidade:**
@@ -235,7 +235,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 - **Hack Obsidian**: Escreva notas no Obsidian → sincronize com Drive → importe para NotebookLM.
 - **Hack Reddit**: Adicione URLs de threads do Reddit como fontes para sintetizar opiniões da comunidade.
 - **Hack Podcast Multi-episódios**: Crie notebooks separados por capítulo de um livro, gerando um episódio de podcast por capítulo.
-- **Hack Retenção Espacada**: Teste-se com flashcards imediatamente, depois 1 dia, 3 dias, 7 dias, 21 dias.
+- **Hack Retençêo Espacada**: Teste-se com flashcards imediatamente, depois 1 dia, 3 dias, 7 dias, 21 dias.
 
 **Extensões úteis:**
 - [YouTube to NotebookLM](https://chromewebstore.google.com/detail/youtube-to-notebooklm/kobncfkmjelbefaoohoblamnbackjggk): envia qualquer vídeo para o NotebookLM em um clique
@@ -249,19 +249,19 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 
 **Aulas:**
 1. Limitações reais: o que a comunidade descobriu na prática
-2. Taxa de alucinação: 13% vs 40% — o que isso significa
+2. Taxa de alucinaçêo: 13% vs 40% — o que isso significa
 3. Privacidade e segurança dos seus documentos
 4. Uso ético em pesquisa acadêmica e jornalismo
 5. O futuro do NotebookLM: o que esperar
 
 **Limitações importantes:**
-- Histórico de chat NÃO é salvo entre sessões
-- Sem opção de exportação nativa (copiar e colar manual)
-- Notebooks não cruzam referências entre si (silos isolados)
+- Histórico de chat NêO é salvo entre sessões
+- Sem opçêo de exportaçêo nativa (copiar e colar manual)
+- Notebooks nêo cruzam referências entre si (silos isolados)
 - Sem modo offline (exceto Audio Overviews baixados no mobile)
-- YouTube carrega apenas a transcrição de texto, não áudio/vídeo
-- Sub-abas de Google Docs NÃO são importadas
-- Precisão diminui perto do limite de fontes
+- YouTube carrega apenas a transcriçêo de texto, nêo áudio/vídeo
+- Sub-abas de Google Docs NêO sêo importadas
+- Precisêo diminui perto do limite de fontes
 
 ---
 
@@ -271,7 +271,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 **Projetos:**
 1. Projeto 1: Criar um curso completo com NotebookLM como base de pesquisa
 2. Projeto 2: Montar uma newsletter semanal automatizada com NotebookLM
-3. Projeto 3: Revisão de literatura de 20 artigos científicos em 2 horas
+3. Projeto 3: Revisêo de literatura de 20 artigos científicos em 2 horas
 4. Projeto 4: Criar um podcast de 5 episódios de um único livro
 
 ---
@@ -280,18 +280,18 @@ O NotebookLM é uma ferramenta de pesquisa e anotação online desenvolvida pelo
 
 | Critério | NotebookLM | ChatGPT/Claude | Perplexity | Notion AI |
 |---|---|---|---|---|
-| Foco | Análise dos SEUS docs | Conhecimento geral | Pesquisa web | Gestão de notas |
+| Foco | Análise dos SEUS docs | Conhecimento geral | Pesquisa web | Gestêo de notas |
 | Grounding | Ancorado nas fontes | Geral + docs | Cita fontes da web | Seus dados |
-| Alucinação | Baixa (13%) | Alta (40%) | Média | Média |
-| Audio/Video | Sim (exclusivo) | Não | Não | Não |
+| Alucinaçêo | Baixa (13%) | Alta (40%) | Média | Média |
+| Audio/Video | Sim (exclusivo) | Nêo | Nêo | Nêo |
 | Citações | Sempre, clicáveis | Parcialmente | Sim | Sim |
-| Melhor para | Pesquisa em seus docs | Criação geral | Pesquisa web atual | Gestão projetos |
+| Melhor para | Pesquisa em seus docs | Criaçêo geral | Pesquisa web atual | Gestêo projetos |
 
 ---
 
 ## FATOS CHAVE PARA O CURSO
 
-1. Taxa de alucinação de apenas **13%** vs 40% do ChatGPT (estudo 2025)
+1. Taxa de alucinaçêo de apenas **13%** vs 40% do ChatGPT (estudo 2025)
 2. Construído inicialmente por **4-5 engenheiros em 6 semanas**
 3. O Audio Overviews é considerado o **recurso de IA mais inovador de 2024**
 4. **Walter Isaacson** usou o NotebookLM para pesquisar seu livro sobre Marie Curie

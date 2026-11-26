@@ -1,4 +1,4 @@
-# Análise dos Arquivos ref/ — Padrão Técnico do Curso
+# Análise dos Arquivos ref/ — Padrêo Técnico do Curso
 
 > Gerado em: Fevereiro 2026
 
@@ -6,7 +6,7 @@
 
 ## O que foi encontrado
 
-A pasta `ref/` contém um **sistema de design completo e padronizado** para construir cursos como páginas HTML estáticas com Tailwind CSS. São dois documentos técnicos de referência obrigatória.
+A pasta `ref/` contém um **sistema de design completo e padronizado** para construir cursos como páginas HTML estáticas com Tailwind CSS. Sêo dois documentos técnicos de referência obrigatória.
 
 ---
 
@@ -16,7 +16,7 @@ O "livro de regras" definitivo. Cobre:
 
 ### Erros Críticos — Nunca Cometer
 1. **Botões SEMPRE à esquerda** — `justify-start`, nunca `justify-center`
-2. **Números em círculo nos tópicos** — não usar setas (▶)
+2. **Números em círculo nos tópicos** — nêo usar setas (▶)
 3. **3 seções obrigatórias por tópico** expansível: "O que é", "Por que aprender", "Conceitos-chave"
 4. **INEMA.CLUB em todas as páginas** — `text-sky-400`, ao lado do logo
 5. **Light mode CSS obrigatório** — bloco de overrides em todas as páginas
@@ -55,9 +55,9 @@ projeto/
 **Página de Trilha (index):**
 - Nav global (logo + INEMA.CLUB + trilhas + theme toggle)
 - Header com gradiente da cor da trilha
-- Stats Grid (4 colunas: Módulos, Tópicos, Duração, Nível)
-- Seção 1: Cards simples clicáveis (grid 2 cols) — `<a>` sem botões
-- Seção 2: Cards detalhados com tópicos expansíveis (6-8 por módulo)
+- Stats Grid (4 colunas: Módulos, Tópicos, Duraçêo, Nível)
+- Seçêo 1: Cards simples clicáveis (grid 2 cols) — `<a>` sem botões
+- Seçêo 2: Cards detalhados com tópicos expansíveis (6-8 por módulo)
 - Botões: "Ver em Modal" + "Ver Completo" (ESQUERDA - justify-start)
 - Modal com `<iframe>` carregando a página completa do módulo
 
@@ -77,7 +77,7 @@ projeto/
 - Número em círculo (pequeno w-6 e grande w-12)
 - Tópico expansível com 3 seções
 - Breadcrumb
-- Resumo do módulo com navegação
+- Resumo do módulo com navegaçêo
 
 ### Tecnologias
 - HTML5 + Tailwind CSS (CDN)
@@ -90,18 +90,18 @@ projeto/
 
 ## CHECKLIST_REVISAO.md (v1.5 — jan/2026)
 
-Lista de verificação QA para cada página antes de publicar. Cobre:
+Lista de verificaçêo QA para cada página antes de publicar. Cobre:
 
 ### Erros Críticos (verificar primeiro)
 - [ ] Botões à ESQUERDA (justify-start)
-- [ ] Números em círculo (não setas)
+- [ ] Números em círculo (nêo setas)
 - [ ] 3 seções por tópico
 - [ ] INEMA.CLUB presente (sky-400)
 - [ ] Light mode CSS incluído
 - [ ] Título módulo text-2xl
-- [ ] TODOS os módulos completos (não só header+botão)
-- [ ] Modal com iframe (não conteúdo duplicado)
-- [ ] Seção de cartões simples clicáveis no index
+- [ ] TODOS os módulos completos (nêo só header+botêo)
+- [ ] Modal com iframe (nêo conteúdo duplicado)
+- [ ] Seçêo de cartões simples clicáveis no index
 
 ### Checklists Específicos
 - Página de Trilha: Nav, Header, Cards de Módulo, Funcionalidade, Responsividade
@@ -119,10 +119,10 @@ Lista de verificação QA para cada página antes de publicar. Cobre:
 | Light mode quebrado | Testar alternando o tema |
 | Título pequeno | Verificar `text-2xl` no h3 do módulo |
 | Modal sem iframe | Modal DEVE usar `<iframe src="modulo-X-X.html">` |
-| Cartões simples com botões | Seção 1 usa `<a>` clicável, SEM botões |
+| Cartões simples com botões | Seçêo 1 usa `<a>` clicável, SEM botões |
 
 ---
 
-## Implicação para o Projeto
+## Implicaçêo para o Projeto
 
-O curso NotebookLM deve ser construído como um **site web estático** seguindo este padrão. Cada página é um arquivo HTML independente que segue rigorosamente o design system definido no MASTER_COMPLETO.md e validado pelo CHECKLIST_REVISAO.md.
+O curso NotebookLM deve ser construído como um **site web estático** seguindo este padrêo. Cada página é um arquivo HTML independente que segue rigorosamente o design system definido no MASTER_COMPLETO.md e validado pelo CHECKLIST_REVISAO.md.
