@@ -44,7 +44,7 @@ Trilha 3 (Purple)  — NotebookLM para Criadores   [Módulos 3.1 a 3.6]
 ## TRILHA 1 — Fundamentos e Ferramentas (Emerald)
 
 ### ✅ index.html — Landing Page
-- [x] Nav: Logo + INEMA.CLUB + Trilhas + Theme Toggle
+- [x] Nav: Logo + ARCKHÉ + Trilhas + Theme Toggle
 - [x] Hero: título, descrição, stats (2 trilhas, 8+ módulos, 50+ tópicos, ~10h)
 - [x] Cards das 2 trilhas com módulos listados
 - [x] Seção "Por que aprender NotebookLM?"
@@ -208,7 +208,7 @@ Antes de marcar qualquer página como ✅, verificar:
 - [ ] Botões à ESQUERDA (`justify-start`)
 - [ ] Números em círculo (não setas)
 - [ ] 3 seções por tópico
-- [ ] INEMA.CLUB presente (`text-sky-400`)
+- [ ] ARCKHÉ presente (`text-sky-400`)
 - [ ] Light mode CSS incluído
 - [ ] Título módulo `text-2xl`
 - [ ] Dark/light mode funcionando

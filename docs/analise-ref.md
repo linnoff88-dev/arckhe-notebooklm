@@ -18,7 +18,7 @@ O "livro de regras" definitivo. Cobre:
 1. **Botões SEMPRE à esquerda** — `justify-start`, nunca `justify-center`
 2. **Números em círculo nos tópicos** — não usar setas (▶)
 3. **3 seções obrigatórias por tópico** expansível: "O que é", "Por que aprender", "Conceitos-chave"
-4. **INEMA.CLUB em todas as páginas** — `text-sky-400`, ao lado do logo
+4. **ARCKHÉ em todas as páginas** — `text-sky-400`, ao lado do logo
 5. **Light mode CSS obrigatório** — bloco de overrides em todas as páginas
 6. **Título do módulo com `text-2xl`** — nunca menor
 
@@ -33,7 +33,7 @@ O "livro de regras" definitivo. Cobre:
 | T6 | Rose | `text-rose-400` |
 
 - **Primary (Yellow)**: `#FACC15` — Logo, CTAs, destaques
-- **Sky**: `text-sky-400` — Link INEMA.CLUB
+- **Sky**: `text-sky-400` — Link ARCKHÉ
 - **Dark mode**: dark-900/800/700/600 customizados
 
 ### Estrutura de Projeto
@@ -53,7 +53,7 @@ projeto/
 ### Estrutura de Páginas
 
 **Página de Trilha (index):**
-- Nav global (logo + INEMA.CLUB + trilhas + theme toggle)
+- Nav global (logo + ARCKHÉ + trilhas + theme toggle)
 - Header com gradiente da cor da trilha
 - Stats Grid (4 colunas: Módulos, Tópicos, Duração, Nível)
 - Seção 1: Cards simples clicáveis (grid 2 cols) — `<a>` sem botões
@@ -96,7 +96,7 @@ Lista de verificação QA para cada página antes de publicar. Cobre:
 - [ ] Botões à ESQUERDA (justify-start)
 - [ ] Números em círculo (não setas)
 - [ ] 3 seções por tópico
-- [ ] INEMA.CLUB presente (sky-400)
+- [ ] ARCKHÉ presente (sky-400)
 - [ ] Light mode CSS incluído
 - [ ] Título módulo text-2xl
 - [ ] TODOS os módulos completos (não só header+botão)
@@ -115,7 +115,7 @@ Lista de verificação QA para cada página antes de publicar. Cobre:
 |------|-----------------|
 | Botões centralizados | Procurar `justify-center` nos botões de módulo |
 | Setas em tópicos | Procurar `▶` ou `→` nos tópicos |
-| Faltando INEMA.CLUB | Verificar navigation |
+| Faltando ARCKHÉ | Verificar navigation |
 | Light mode quebrado | Testar alternando o tema |
 | Título pequeno | Verificar `text-2xl` no h3 do módulo |
 | Modal sem iframe | Modal DEVE usar `<iframe src="modulo-X-X.html">` |
