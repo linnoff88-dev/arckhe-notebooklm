@@ -238,7 +238,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotaçêo online desenvolvida pelo
 - **Hack Retençêo Espacada**: Teste-se com flashcards imediatamente, depois 1 dia, 3 dias, 7 dias, 21 dias.
 
 **Extensões úteis:**
-- [YouTube to NotebookLM](https://chromewebstore.google.com/detail/youtube-to-notebooklm/kobncfkmjelbefaoohoblamnbackjggk): envia qualquer vídeo para o NotebookLM em um clique
+- [YouTube to NotebookLM](https://chromewebstore.google.com/detail/youtube-to-arckhe-notebooklm/kobncfkmjelbefaoohoblamnbackjggk): envia qualquer vídeo para o NotebookLM em um clique
 - [XMind NotebookLM Mind Map Extractor](https://xmind.com/tools/notebooklm-mind-map-extractor): exporta mapas mentais
 - [Readwise to NotebookLM](https://docs.readwise.io/readwise/docs/exporting-highlights/notebooklm): exporta highlights do Readwise
 
@@ -305,7 +305,7 @@ O NotebookLM é uma ferramenta de pesquisa e anotaçêo online desenvolvida pelo
 ## RECURSOS OFICIAIS
 
 - **NotebookLM**: https://notebooklm.google.com
-- **Central de Ajuda (PT-BR)**: https://support.google.com/notebooklm/?hl=pt-BR
+- **Central de Ajuda (PT-BR)**: https://support.google.com/arckhe-notebooklm/?hl=pt-BR
 - **Planos e Preços**: https://notebooklm.google/plans
 - **Blog Google**: https://blog.google/innovation-and-ai/models-and-research/google-labs/
 - **Twitter/X Oficial**: @NotebookLM
