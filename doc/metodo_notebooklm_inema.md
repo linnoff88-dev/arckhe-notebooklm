@@ -166,7 +166,7 @@ Para cada modelo (imagem/vídeo), busque:
 > **Formato de resposta obrigatório:**  
 > 1) Prompt final (copiar e colar)  
 > 2) Variaçêo 1 (mais realista)  
-> 3) Variaçêo 2 (mais cARCKHÉtográfica)  
+> 3) Variaçêo 2 (mais cinematográfica)  
 > 4) Lista de parâmetros usados + por quê  
 > 5) Checklist rápido de uso (onde colar, formato, proporçêo)
 
@@ -177,7 +177,7 @@ Copie e preencha:
 - Modelo/ferramenta:  
 - Objetivo: (thumbnail, capa, anúncio)  
 - Assunto principal:  
-- Estilo: (realista / cARCKHÉtic / anime / etc.)  
+- Estilo: (realista / cinematic / anime / etc.)  
 - Ambiente:  
 - Iluminaçêo:  
 - Câmera: (ângulo, lente, enquadramento)  
@@ -240,7 +240,7 @@ Copie e preencha:
 > Responda somente com base nas fontes deste notebook.
 
 ### 5.3 Prompt para o Prompt Engineer (Thumbnail)
-> Usando somente a documentaçêo carregada, gere um prompt para uma thumbnail cARCKHÉtográfica:  
+> Usando somente a documentaçêo carregada, gere um prompt para uma thumbnail cinematográfica:  
 > “cérebro de IA futurista brilhando, estilo high-end, contraste forte, foco no centro, fundo minimalista, sem texto, formato 16:9”.  
 > Entregue prompt final + 2 variações + parâmetros usados.
 
