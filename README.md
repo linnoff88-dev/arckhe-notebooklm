@@ -1,24 +1,26 @@
-[![arckhe-notebooklm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-notebooklm/)
-
 # arckhe-notebooklm — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-notebooklm](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-notebooklm/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-notebooklm/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-notebooklm/](https://linnoff88-dev.github.io/arckhe-notebooklm/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `docs/` | Conteúdo publicado |
+- `curso`
+- `doc`
+- `docs`
+- `index.html`
+- `package.json`
+- `todo.md`
 
-## Navegação
+## Na mesma família (N6)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-notebooklm/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-notebooklm)
+Outros projetos do núcleo **N6** — Agentes / Agentic OS (Jarvis, INTELECTO, OpenPCBot, segundo cérebro):
+
+- [loop-r-eng-execucao-longa](https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa/)
+- [agentes-do-zero](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [trabalho-chato-agente](https://linnoff88-dev.github.io/arckhe-trabalho-chato-agente/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-notebooklm](https://github.com/linnoff88-dev/arckhe-notebooklm)
+ARCKHÉ AI · [arckhe-notebooklm](https://github.com/linnoff88-dev/arckhe-notebooklm)
